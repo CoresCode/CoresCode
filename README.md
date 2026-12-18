@@ -2,8 +2,6 @@
 
 **AI & ML student** at Government Polytechnic Mumbai · Python · Deep Learning · Computer Vision
 
-🎯 **Open to AI / ML internships** (6th semester, 2027)
-
 
 ### What I'm working on
 - 🧠 Deep learning and computer vision
